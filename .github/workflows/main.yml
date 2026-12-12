@@ -16,7 +16,8 @@ jobs:
         shell: bash
         run: |
           ZIP_FILE=""
-          if [ -f AmarKhamar-v1.zip ]; then ZIP_FILE="AmarKhamar-v1.zip";
+          if [ -f AmarKhamar-v2.zip ]; then ZIP_FILE="AmarKhamar-v2.zip";
+          elif [ -f AmarKhamar-v1.zip ]; then ZIP_FILE="AmarKhamar-v1.zip";
           elif [ -f AmarKhamar.zip ]; then ZIP_FILE="AmarKhamar.zip"; fi
           if [ -n "$ZIP_FILE" ]; then
             echo "$ZIP_FILE found - unzipping..."
