@@ -16,7 +16,8 @@ jobs:
         shell: bash
         run: |
           ZIP_FILE=""
-          if [ -f AmarKhamar-v3.zip ]; then ZIP_FILE="AmarKhamar-v3.zip";
+          if [ -f AmarKhamar-v4.zip ]; then ZIP_FILE="AmarKhamar-v4.zip";
+          elif [ -f AmarKhamar-v3.zip ]; then ZIP_FILE="AmarKhamar-v3.zip";
           elif [ -f AmarKhamar-v2.zip ]; then ZIP_FILE="AmarKhamar-v2.zip";
           elif [ -f AmarKhamar-v1.zip ]; then ZIP_FILE="AmarKhamar-v1.zip";
           elif [ -f AmarKhamar.zip ]; then ZIP_FILE="AmarKhamar.zip"; fi
